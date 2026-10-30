@@ -1,4 +1,3 @@
 ## Hi there 
-
-That Account is just used for school
+I do some software stuff. Atleast I think so
 
